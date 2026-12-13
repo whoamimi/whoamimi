@@ -6,9 +6,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/whoamimi/human-cognition"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-human-cognition-dark.svg"><img src="assets/project-human-cognition-light.svg" width="49%" alt="human-cognition"></picture></a>&nbsp;<a href="https://github.com/whoamimi/plugin-mimi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-plugin-mimi-dark.svg"><img src="assets/project-plugin-mimi-light.svg" width="49%" alt="plugin-mimi"></picture></a>
+<a href="https://github.com/whoamimi/gaby-gatekeeper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gaby-gatekeeper-dark.svg"><img src="assets/project-gaby-gatekeeper-light.svg" width="49%" alt="gaby-gatekeeper"></picture></a>&nbsp;<a href="https://github.com/whoamimi/human-cognition"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-human-cognition-dark.svg"><img src="assets/project-human-cognition-light.svg" width="49%" alt="human-cognition"></picture></a>
 
-<a href="https://github.com/whoamimi/pyspark-statistical-inference"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pyspark-statistical-inference-dark.svg"><img src="assets/project-pyspark-statistical-inference-light.svg" width="49%" alt="pyspark-statistical-inference"></picture></a>&nbsp;<a href="https://github.com/whoamimi/ml-architectures"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ml-architectures-dark.svg"><img src="assets/project-ml-architectures-light.svg" width="49%" alt="ml-architectures"></picture></a>
+<a href="https://github.com/whoamimi/workspace"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-workspace-dark.svg"><img src="assets/project-workspace-light.svg" width="49%" alt="workspace"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

@@ -1,0 +1,626 @@
+{
+ "key": "6b52776e",
+ "stars": 22,
+ "contributions": 838,
+ "repos": 47,
+ "followers": 207,
+ "languages": [
+  [
+   "Jupyter Notebook",
+   45880456
+  ],
+  [
+   "HTML",
+   14872253
+  ],
+  [
+   "Python",
+   9827446
+  ],
+  [
+   "TypeScript",
+   532328
+  ],
+  [
+   "Rust",
+   174413
+  ],
+  [
+   "CSS",
+   45170
+  ],
+  [
+   "JavaScript",
+   40200
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 2,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 8
+ },
+ "pins": [
+  {
+   "name": "gaby-gatekeeper",
+   "url": "https://github.com/whoamimi/gaby-gatekeeper",
+   "text": "Self-directed AI agent using Google Bigquery for Kaggle hackathon.",
+   "fork": false,
+   "stars": 1,
+   "language": "Jupyter Notebook",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "autonomous-agents",
+    "bigquery",
+    "google-cloud",
+    "kaggle-competition"
+   ]
+  },
+  {
+   "name": "human-cognition",
+   "url": "https://github.com/whoamimi/human-cognition",
+   "text": "Contains experiments and models on human behavior attributes like emotions, personality types and big5 traits. Mainly focusing on Language models.",
+   "fork": false,
+   "stars": 4,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "workspace",
+   "url": "https://github.com/whoamimi/workspace",
+   "text": "Workspace containing hackathon projects & algorithm textbook exercises.",
+   "fork": false,
+   "stars": 1,
+   "language": "Jupyter Notebook",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "human-cognition",
+   "url": "https://github.com/whoamimi/human-cognition",
+   "text": "Contains experiments and models on human behavior attributes like emotions, personality types and big5 traits. Mainly focusing on Language models.",
+   "fork": false,
+   "stars": 4,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "TensorRT-LLM",
+   "url": "https://github.com/whoamimi/TensorRT-LLM",
+   "text": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
+   "fork": true,
+   "stars": 3,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "pyspark-statistical-inference",
+   "url": "https://github.com/whoamimi/pyspark-statistical-inference",
+   "text": "Code snippets and tutorials for working with social science data in PySpark",
+   "fork": false,
+   "stars": 3,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "plugin-mimi",
+   "url": "https://github.com/whoamimi/plugin-mimi",
+   "text": "Claude AI Plugin SKILL bundle to help my life of existing as an idiot. Compatiable with Claude Web/Desktop, Claude Code.",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": [
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-plugin",
+    "claude-skills"
+   ]
+  },
+  {
+   "name": "Software-Security-Analysis",
+   "url": "https://github.com/whoamimi/Software-Security-Analysis",
+   "text": "Static Analysis Course",
+   "fork": true,
+   "stars": 2,
+   "language": "LLVM",
+   "topics": []
+  },
+  {
+   "name": "ml-architectures",
+   "url": "https://github.com/whoamimi/ml-architectures",
+   "text": "Personal collection of notebooks, Python scripts, and experimental work focused on deep learning and machine learning model architectures. It serves as a sandbox for trying out ideas, reproducing papers, building custom layers, and refining approaches to tasks such as classification, ranking, and generative modeling.",
+   "fork": false,
+   "stars": 2,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "ClusteringInLatentSpace",
+   "url": "https://github.com/whoamimi/ClusteringInLatentSpace",
+   "text": "Latent space experiments",
+   "fork": false,
+   "stars": 2,
+   "language": "Jupyter Notebook",
+   "topics": [
+    "natura",
+    "neural-network",
+    "nlp-machine-learning",
+    "pytorch",
+    "pytorch-implementation",
+    "transformers"
+   ]
+  },
+  {
+   "name": "full-stack-fastapi-template",
+   "url": "https://github.com/whoamimi/full-stack-fastapi-template",
+   "text": "Full-stack web application template with FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Compose.",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Awesome-Hacking",
+   "url": "https://github.com/whoamimi/Awesome-Hacking",
+   "text": "A collection of various awesome lists for hackers, pentesters and security researchers",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "workspace",
+   "url": "https://github.com/whoamimi/workspace",
+   "text": "Workspace containing hackathon projects & algorithm textbook exercises.",
+   "fork": false,
+   "stars": 1,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "system_prompts_leaks",
+   "url": "https://github.com/whoamimi/system_prompts_leaks",
+   "text": "Extracted system prompts from Anthropic - Claude Fable 5.1, Opus 5, Claude Design, Claude Code. OpenAI - ChatGPT GPT-6-Astra, Codex. Google - Gemini 3.8 Flash, 3.1 Pro, Antigravity. xAI - Grok, Grok Bot, Cursor, Kimi and more! Updated regularly.",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "foodlens",
+   "url": "https://github.com/whoamimi/foodlens",
+   "text": "Native Food Camera with Google AI Studio",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "stripe-kitty-hooks",
+   "url": "https://github.com/whoamimi/stripe-kitty-hooks",
+   "text": "Universal Stripe Webhook Platform to catch all events from apps and partner integrations, then to your piggy bank.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "gaby-decisions",
+   "url": "https://github.com/whoamimi/gaby-decisions",
+   "text": "Autonomous AI Agent for data lifecycle management.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "lightning-studio-vite-react-template",
+   "url": "https://github.com/whoamimi/lightning-studio-vite-react-template",
+   "text": "Vite + React/JS/CSS + Python template served as a single container on Lightning AI studio. (alternative to Dockers)",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "gaby-gatekeeper",
+   "url": "https://github.com/whoamimi/gaby-gatekeeper",
+   "text": "Self-directed AI agent using Google Bigquery for Kaggle hackathon.",
+   "fork": false,
+   "stars": 1,
+   "language": "Jupyter Notebook",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "autonomous-agents",
+    "bigquery",
+    "google-cloud",
+    "kaggle-competition"
+   ]
+  },
+  {
+   "name": "whoamimi",
+   "url": "https://github.com/whoamimi/whoamimi",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "learn-ocaml-workshop",
+   "url": "https://github.com/whoamimi/learn-ocaml-workshop",
+   "text": "Exercises and projects for Jane Street's OCaml Workshop",
+   "fork": true,
+   "stars": 0,
+   "language": "OCaml",
+   "topics": []
+  },
+  {
+   "name": "attack-navigator",
+   "url": "https://github.com/whoamimi/attack-navigator",
+   "text": "Web app that provides basic navigation and annotation of ATT&CK matrices",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "TryHackMe",
+   "url": "https://github.com/whoamimi/TryHackMe",
+   "text": "All TryHackMe's CTF's and all Walkthroughs solves.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "StatProofBookTools",
+   "url": "https://github.com/whoamimi/StatProofBookTools",
+   "text": "Tools for The Book of Statistical Proofs",
+   "fork": true,
+   "stars": 0,
+   "language": "TeX",
+   "topics": []
+  },
+  {
+   "name": "kit-security-offense",
+   "url": "https://github.com/whoamimi/kit-security-offense",
+   "text": "Security tools & resources to perform pentesting against someones loot (PC)",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "kit-security-defense",
+   "url": "https://github.com/whoamimi/kit-security-defense",
+   "text": "Security tools & resources to defend your loot (PC)",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "endlessh",
+   "url": "https://github.com/whoamimi/endlessh",
+   "text": "SSH tarpit that slowly sends an endless banner",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Claude-BugHunter",
+   "url": "https://github.com/whoamimi/Claude-BugHunter",
+   "text": "A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "hackster-programmer",
+   "url": "https://github.com/whoamimi/hackster-programmer",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "crypto-img4",
+   "url": "https://github.com/whoamimi/crypto-img4",
+   "text": "A toolkit for extracting, analyzing, and decrypting Apple IMG4 firmware components (IM4P, IM4M, IM4R).",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "paypal-mcp-server",
+   "url": "https://github.com/whoamimi/paypal-mcp-server",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Advanced-File-Encryption",
+   "url": "https://github.com/whoamimi/Advanced-File-Encryption",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "coles-woolworths-mcp-server",
+   "url": "https://github.com/whoamimi/coles-woolworths-mcp-server",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "agent-toolkit",
+   "url": "https://github.com/whoamimi/agent-toolkit",
+   "text": "PayPal Agent Toolkit Starter pack.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "paypal-rest-api-specifications",
+   "url": "https://github.com/whoamimi/paypal-rest-api-specifications",
+   "text": "This repository contains the specification files for PayPal REST APIs.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "wordpress-hacking",
+   "url": "https://github.com/whoamimi/wordpress-hacking",
+   "text": "A collection of useful resources for hacking WordPress and it's plugins and themes",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "quant-mcp-connector",
+   "url": "https://github.com/whoamimi/quant-mcp-connector",
+   "text": "Realtime trading botnet MCP server. Enables Claude subagents to access top training materials in quantitative finance.",
+   "fork": true,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "chat",
+   "url": "https://github.com/whoamimi/chat",
+   "text": "A Retrieval Augmented Generation (RAG) chatbot implementation with FastAPI, Redis and OpenAI's GPT-4o. The chatbot answers questions about new technology trends.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "the-book-of-secret-knowledge",
+   "url": "https://github.com/whoamimi/the-book-of-secret-knowledge",
+   "text": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "awesome-mac",
+   "url": "https://github.com/whoamimi/awesome-mac",
+   "text": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+   "fork": true,
+   "stars": 0,
+   "language": "Swift",
+   "topics": []
+  },
+  {
+   "name": "thecoven.github.io",
+   "url": "https://github.com/whoamimi/thecoven.github.io",
+   "text": "The Coven API Wiki docs.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "fastmcp",
+   "url": "https://github.com/whoamimi/fastmcp",
+   "text": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "backdoorjerry",
+   "url": "https://github.com/whoamimi/backdoorjerry",
+   "text": "Selneium Browser Starter kit",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "react-planet",
+   "url": "https://github.com/whoamimi/react-planet",
+   "text": "A react lib for building circular menus in a very easy and handy way.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "nyc-trip-data",
+   "url": "https://github.com/whoamimi/nyc-trip-data",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "gaby-cortex",
+   "url": "https://github.com/whoamimi/gaby-cortex",
+   "text": "Self-directed AI Data Engineer with FastAPI SSE.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "data-science",
+    "machine-learning",
+    "agentic-ai",
+    "agents",
+    "ai"
+   ]
+  },
+  {
+   "name": "agent-starter-react",
+   "url": "https://github.com/whoamimi/agent-starter-react",
+   "text": "A complete voice AI frontend app for LiveKit Agents with Next.js",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "kaggle-kernel",
+   "url": "https://github.com/whoamimi/kaggle-kernel",
+   "text": "My Kaggle Notebooks Workspace.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": [
+    "kaggle",
+    "machine-learning",
+    "multilabel-classification",
+    "pytorch",
+    "kaggle-challenge",
+    "kaggle-competition",
+    "kaggle-solution",
+    "sklearn"
+   ]
+  },
+  {
+   "name": "promptless",
+   "url": "https://github.com/whoamimi/promptless",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "explore-gpt",
+   "url": "https://github.com/whoamimi/explore-gpt",
+   "text": "Contains jupyter notebook of analytics performed on transformers specifically gpt2 framework.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  }
+ ]
+}
