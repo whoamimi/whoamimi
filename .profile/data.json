@@ -1,5 +1,5 @@
 {
- "key": "8d1757c2",
+ "key": "db92f939",
  "stars": 22,
  "contributions": 841,
  "repos": 48,
@@ -253,6 +253,15 @@
    ]
   },
   {
+   "name": "hackster-programmer",
+   "url": "https://github.com/whoamimi/hackster-programmer",
+   "text": "",
+   "fork": true,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
    "name": "full-stack-fastapi-template",
    "url": "https://github.com/whoamimi/full-stack-fastapi-template",
    "text": "Full-stack web application template with FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Compose.",
@@ -426,15 +435,6 @@
    "url": "https://github.com/whoamimi/Claude-BugHunter",
    "text": "A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
    "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "hackster-programmer",
-   "url": "https://github.com/whoamimi/hackster-programmer",
-   "text": "",
-   "fork": true,
    "stars": 0,
    "language": "Python",
    "topics": []
