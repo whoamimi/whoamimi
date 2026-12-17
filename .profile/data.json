@@ -1,6 +1,6 @@
 {
- "key": "8bd6a99a",
- "stars": 22,
+ "key": "e5c0ae76",
+ "stars": 23,
  "contributions": 841,
  "repos": 48,
  "followers": 205,
@@ -257,6 +257,15 @@
    ]
   },
   {
+   "name": "whoamimi",
+   "url": "https://github.com/whoamimi/whoamimi",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
    "name": "hackster-programmer",
    "url": "https://github.com/whoamimi/hackster-programmer",
    "text": "",
@@ -360,15 +369,6 @@
    "fork": true,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "whoamimi",
-   "url": "https://github.com/whoamimi/whoamimi",
-   "text": "My GitHub profile",
-   "fork": false,
-   "stars": 0,
-   "language": null,
    "topics": []
   },
   {
