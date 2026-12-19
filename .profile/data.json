@@ -1,5 +1,5 @@
 {
- "key": "10e30f7a",
+ "key": "bf7f96b5",
  "stars": 23,
  "contributions": 839,
  "repos": 48,
@@ -265,6 +265,15 @@
    ]
   },
   {
+   "name": "discord-activity-cloudflare-starter",
+   "url": "https://github.com/whoamimi/discord-activity-cloudflare-starter",
+   "text": "This is a simple Discord Activity starter that utilizes Cloudflare Workers and Cloudflare Pages",
+   "fork": true,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
    "name": "whoamimi",
    "url": "https://github.com/whoamimi/whoamimi",
    "text": "My GitHub profile",
@@ -369,15 +378,6 @@
     "google-cloud",
     "kaggle-competition"
    ]
-  },
-  {
-   "name": "discord-activity-cloudflare-starter",
-   "url": "https://github.com/whoamimi/discord-activity-cloudflare-starter",
-   "text": "This is a simple Discord Activity starter that utilizes Cloudflare Workers and Cloudflare Pages",
-   "fork": true,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
   },
   {
    "name": "learn-ocaml-workshop",
