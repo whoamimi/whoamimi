@@ -1,7 +1,7 @@
 {
- "key": "939a7af3",
+ "key": "fd5e91e",
  "stars": 24,
- "contributions": 960,
+ "contributions": 963,
  "repos": 48,
  "followers": 218,
  "languages": [
@@ -26,12 +26,12 @@
    174413
   ],
   [
-   "CSS",
-   45170
+   "JavaScript",
+   132652
   ],
   [
-   "JavaScript",
-   40200
+   "CSS",
+   56716
   ]
  ],
  "days": [
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 13,
+    "c": 20,
     "day": 26,
     "today": true
    }
@@ -185,6 +185,21 @@
    "stars": 1,
    "language": "Jupyter Notebook",
    "topics": []
+  },
+  {
+   "name": "plugin-mimi",
+   "url": "https://github.com/whoamimi/plugin-mimi",
+   "text": "Claude AI Plugin SKILL bundle to help my life of existing as an idiot. Compatiable with Claude Web/Desktop, Claude Code.",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": [
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-plugin",
+    "claude-skills"
+   ]
   }
  ],
  "all": [
@@ -398,6 +413,20 @@
    ]
   },
   {
+   "name": "kobi-github-app",
+   "url": "https://github.com/whoamimi/kobi-github-app",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "evaluation",
+    "github",
+    "github-app",
+    "research-paper"
+   ]
+  },
+  {
    "name": "learn-ocaml-workshop",
    "url": "https://github.com/whoamimi/learn-ocaml-workshop",
    "text": "Exercises and projects for Jane Street's OCaml Workshop",
@@ -557,15 +586,6 @@
    "fork": true,
    "stars": 0,
    "language": "Swift",
-   "topics": []
-  },
-  {
-   "name": "thecoven.github.io",
-   "url": "https://github.com/whoamimi/thecoven.github.io",
-   "text": "The Coven API Wiki docs.",
-   "fork": false,
-   "stars": 0,
-   "language": null,
    "topics": []
   },
   {
