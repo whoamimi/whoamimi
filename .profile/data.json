@@ -1,7 +1,7 @@
 {
- "key": "919fd46",
+ "key": "4d6c8d73",
  "stars": 24,
- "contributions": 1085,
+ "contributions": 1086,
  "repos": 48,
  "followers": 221,
  "languages": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 78,
+    "c": 79,
     "day": 27,
     "today": true
    },
@@ -175,6 +175,20 @@
     "claude-code-plugin",
     "claude-plugin",
     "claude-skills"
+   ]
+  },
+  {
+   "name": "kobi-github-app",
+   "url": "https://github.com/whoamimi/kobi-github-app",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "evaluation",
+    "github",
+    "github-app",
+    "research-paper"
    ]
   }
  ],
