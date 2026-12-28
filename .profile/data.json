@@ -1,5 +1,5 @@
 {
- "key": "825a12ac",
+ "key": "db8baa4c",
  "stars": 24,
  "contributions": 1097,
  "repos": 53,
@@ -113,9 +113,13 @@
    {
     "c": 90,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 8
  },
  "pins": [
