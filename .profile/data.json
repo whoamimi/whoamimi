@@ -1,7 +1,7 @@
 {
- "key": "ee258b89",
- "stars": 25,
- "contributions": 1231,
+ "key": "68090648",
+ "stars": 26,
+ "contributions": 1233,
  "repos": 56,
  "followers": 224,
  "languages": [
@@ -22,12 +22,12 @@
    532328
   ],
   [
-   "Rust",
-   174413
+   "JavaScript",
+   191148
   ],
   [
-   "JavaScript",
-   162602
+   "Rust",
+   174413
   ],
   [
    "PHP",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 96,
+    "c": 98,
     "day": 31,
     "today": true
    },
@@ -274,6 +274,20 @@
     "pytorch",
     "pytorch-implementation",
     "transformers"
+   ]
+  },
+  {
+   "name": "kobi-wordpress-plugin",
+   "url": "https://github.com/whoamimi/kobi-wordpress-plugin",
+   "text": "AI Provenance Certification Badge Plugin for WordPress",
+   "fork": false,
+   "stars": 1,
+   "language": "PHP",
+   "topics": [
+    "ai-evaluation",
+    "supply-chain-analytics",
+    "wordpress",
+    "wordpress-plugin"
    ]
   },
   {
@@ -460,21 +474,12 @@
    "topics": []
   },
   {
-   "name": "kobi-wordpress-plugin",
-   "url": "https://github.com/whoamimi/kobi-wordpress-plugin",
-   "text": "AI Reliability Badge Plugin for Wordpress - https://kobi-github-app.vercel.app/",
-   "fork": false,
-   "stars": 0,
-   "language": "PHP",
-   "topics": []
-  },
-  {
    "name": "kobi-vitepress-plugin",
    "url": "https://github.com/whoamimi/kobi-vitepress-plugin",
    "text": "Vitepress Kobi Plugin Certificate Badge https://kobi-github-app.vercel.app/",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "JavaScript",
    "topics": []
   },
   {
