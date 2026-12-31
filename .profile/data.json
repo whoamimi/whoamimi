@@ -1,7 +1,7 @@
 {
- "key": "317aa670",
- "stars": 24,
- "contributions": 1225,
+ "key": "1f90ea44",
+ "stars": 25,
+ "contributions": 1228,
  "repos": 56,
  "followers": 224,
  "languages": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 90,
+    "c": 93,
     "day": 31,
     "today": true
    },
@@ -170,15 +170,6 @@
    "topics": []
   },
   {
-   "name": "workspace",
-   "url": "https://github.com/whoamimi/workspace",
-   "text": "Workspace containing hackathon projects & algorithm textbook exercises.",
-   "fork": false,
-   "stars": 1,
-   "language": "Jupyter Notebook",
-   "topics": []
-  },
-  {
    "name": "plugin-mimi",
    "url": "https://github.com/whoamimi/plugin-mimi",
    "text": "Claude AI Plugin SKILL bundle to help my life of existing as an idiot. Compatiable with Claude Web/Desktop, Claude Code.",
@@ -198,7 +189,7 @@
    "url": "https://github.com/whoamimi/kobi-github-app",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "JavaScript",
    "topics": [
     "evaluation",
@@ -283,6 +274,20 @@
     "pytorch",
     "pytorch-implementation",
     "transformers"
+   ]
+  },
+  {
+   "name": "kobi-github-app",
+   "url": "https://github.com/whoamimi/kobi-github-app",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "evaluation",
+    "github",
+    "github-app",
+    "research-paper"
    ]
   },
   {
@@ -489,20 +494,6 @@
    "stars": 0,
    "language": null,
    "topics": []
-  },
-  {
-   "name": "kobi-github-app",
-   "url": "https://github.com/whoamimi/kobi-github-app",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": [
-    "evaluation",
-    "github",
-    "github-app",
-    "research-paper"
-   ]
   },
   {
    "name": "learn-ocaml-workshop",
