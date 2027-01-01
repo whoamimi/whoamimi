@@ -1,9 +1,9 @@
 {
- "key": "db696b28",
+ "key": "c535e29",
  "stars": 26,
- "contributions": 1273,
+ "contributions": 1274,
  "repos": 58,
- "followers": 224,
+ "followers": 223,
  "languages": [
   [
    "Jupyter Notebook",
@@ -19,7 +19,7 @@
   ],
   [
    "TypeScript",
-   532328
+   852999
   ],
   [
    "JavaScript",
@@ -31,7 +31,7 @@
   ],
   [
    "CSS",
-   70053
+   70537
   ]
  ],
  "days": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 33,
+    "c": 34,
     "day": 1,
     "today": true
    },
@@ -445,7 +445,7 @@
    "name": "agentic-inbox",
    "url": "https://github.com/whoamimi/agentic-inbox",
    "text": "A self-hosted email client with an AI agent, running entirely on Cloudflare Workers",
-   "fork": true,
+   "fork": false,
    "stars": 0,
    "language": "TypeScript",
    "topics": []
