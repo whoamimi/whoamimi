@@ -1,8 +1,8 @@
 {
- "key": "3a0c6f17",
+ "key": "db696b28",
  "stars": 26,
- "contributions": 1272,
- "repos": 57,
+ "contributions": 1273,
+ "repos": 58,
  "followers": 224,
  "languages": [
   [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 32,
+    "c": 33,
     "day": 1,
     "today": true
    },
@@ -440,6 +440,15 @@
     "google-cloud",
     "kaggle-competition"
    ]
+  },
+  {
+   "name": "agentic-inbox",
+   "url": "https://github.com/whoamimi/agentic-inbox",
+   "text": "A self-hosted email client with an AI agent, running entirely on Cloudflare Workers",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
   },
   {
    "name": "python-project-template",
